@@ -19,7 +19,7 @@ runs:
   steps:
     - name: Checkout FS
       shell: bash
-      run: git clone --depth 1 https://github.com/drtheodor/static-file-server "${{ runner.temp }}/sfs"
+      run: git clone --depth 1 https://github.com/vmbbi/static-file-server "${{ runner.temp }}/sfs"
 
     - name: Copy files
       shell: bash
